@@ -1,3 +1,5 @@
+
+
 # Indoor_wifi_localization
 
 ## 测量RSSI信号数据并建立数据库
@@ -106,7 +108,7 @@
 
   > cd src/sniff_network
 
-- 运行*result_rssi_visulizer.py*绘制对应的热力图，运行**python3 result_rssi_visualizer.py -h**查看帮助，示例运行如下
+- 运行*result_rssi_visualizer.py*绘制对应的热力图，运行**python3 result_rssi_visualizer.py -h**查看帮助，示例运行如下
 
   > python3 result_rssi_visualizer.py -f ../../data/train.txt -s rssi_heatmap.png
 
@@ -187,4 +189,4 @@ client的图形界面示例：
 - MacOS命令行网络设置检查：http://osxdaily.com/2014/09/03/list-all-network-hardware-from-the-command-line-in-os-x/
 - 8 Linux Commands: To Find Out Wireless Network Speed, Signal Strength And Other Information: https://www.cyberciti.biz/tips/linux-find-out-wireless-network-speed-signal-strength.html
 
-### 
+###
